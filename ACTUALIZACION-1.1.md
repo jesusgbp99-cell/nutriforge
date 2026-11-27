@@ -15,3 +15,4 @@
 
 ## Publicación
 Esta carpeta es para probar en la rama `nutriforge-1.1`. No cambies la fuente de GitHub Pages: debe seguir en `main` hasta que la nueva versión se haya revisado y probado.
+Disparador de despliegue para generar vista previa en Vercel.
